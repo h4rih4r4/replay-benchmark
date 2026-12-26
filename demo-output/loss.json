@@ -1,0 +1,79 @@
+{
+  "accepted_source_events": [
+    {
+      "event_id": "RP-01",
+      "line": 1
+    },
+    {
+      "event_id": "RP-02",
+      "line": 2
+    },
+    {
+      "event_id": "RP-03",
+      "line": 4
+    },
+    {
+      "event_id": "RP-04",
+      "line": 5
+    },
+    {
+      "event_id": "RP-05",
+      "line": 7
+    }
+  ],
+  "batch_lengths": [
+    2,
+    2
+  ],
+  "batch_size": 2,
+  "counts": {
+    "accepted_source": 5,
+    "distinct_processed_ids": 4,
+    "duplicate_deliveries": 0,
+    "invalid_source": 2,
+    "omitted_source": 1,
+    "processed_deliveries": 4,
+    "scheduled_deliveries": 4,
+    "source_lines": 7
+  },
+  "invalid_lines": [
+    {
+      "line": 3,
+      "reason": "invalid_json_or_utf8"
+    },
+    {
+      "line": 6,
+      "reason": "duplicate_source_id"
+    }
+  ],
+  "observed_counts_by_id": {
+    "RP-01": 1,
+    "RP-02": 1,
+    "RP-04": 1,
+    "RP-05": 1
+  },
+  "observed_ids": [
+    "RP-01",
+    "RP-02",
+    "RP-04",
+    "RP-05"
+  ],
+  "omitted_source_ids": [
+    "RP-03"
+  ],
+  "scenario": "loss",
+  "scenario_change": {
+    "event_ids": [
+      "RP-03"
+    ],
+    "status": "applied"
+  },
+  "scenario_condition": "Omit the third accepted event.",
+  "scheduled_ids": [
+    "RP-01",
+    "RP-02",
+    "RP-04",
+    "RP-05"
+  ],
+  "schema_version": 1
+}
