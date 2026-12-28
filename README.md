@@ -2,8 +2,6 @@
 
 Replay a small synthetic JSONL fixture into an in-memory counting sink. Inspect how fixed duplication, reordering, and omission affect the delivered stream and reconcile every input line. The benchmark runs once per invocation and uses only local files and memory.
 
-The [documentation pack](docs/README.md) includes the engineering design, a beginner walkthrough, interview preparation, and a source map.
-
 ## Run the demo
 
 Run these commands from this repository's root in PowerShell using Python 3.9 or newer.
